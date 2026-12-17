@@ -1,4 +1,3 @@
-# Supply_chain_and_Inventory_Intelligence.
 # Supply Chain and Inventory Intelligence
 
 An end-to-end analytics project on sales, purchases, inventory, suppliers and warehouses, built with SQL Server and Power BI.
