@@ -4,7 +4,7 @@ An end-to-end analytics project on sales, purchases, inventory, suppliers and wa
 
 </> Markdown
 
-![Dashboard](Screenshots/dashboard_overview.png)
+![Dashboard](supplychain_inventory_analysis.png)
 
 ## Project Overview
 A star-schema database (4 dimension and 3 fact tables) feeds a one-page interactive Power BI dashboard covering January 2025 to December 2026.
@@ -75,7 +75,4 @@ Key DAX: inventory value uses only the latest snapshot; turnover is total cost d
 
 ## Author 
 Sakshi Indurkar
-[connect with me on LinkeDIn](https://www.linkedin.com/in/sakshiindurkar/)
-
-## Author
-[Your Name] | [LinkedIn URL]
+[Connect with me on LinkeDIn](https://www.linkedin.com/in/sakshiindurkar/)
