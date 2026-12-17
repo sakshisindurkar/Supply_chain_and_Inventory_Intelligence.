@@ -22,7 +22,7 @@ Stock ties up cash, while running low risks lost sales. Managers need one view o
 SQL Server Express (storage and analysis), Power BI Desktop (modelling and visuals), Power Query (data import), DAX (measures).
 
 ## Dataset
-Sample data for portfolio use: 72 products, 25 suppliers, 13 warehouses, 12,000 sales rows, 6,000 purchase rows and 22,464 inventory snapshot rows. See [data dictionary](Dataset/data_dictionary.md).
+Sample data for portfolio use: 72 products, 25 suppliers, 13 warehouses, 12,000 sales rows, 6,000 purchase rows and 22,464 inventory snapshot rows.
 
 ## Data Preparation and Quality Checks
 - No missing values in any table, and no duplicate IDs (first column of each table)
