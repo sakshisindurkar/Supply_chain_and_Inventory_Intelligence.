@@ -2,6 +2,8 @@
 
 An end-to-end analytics project on sales, purchases, inventory, suppliers and warehouses, built with SQL Server and Power BI.
 
+</> Markdown
+
 ![Dashboard](Screenshots/dashboard_overview.png)
 
 ## Project Overview
