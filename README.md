@@ -32,7 +32,7 @@ Sample data for portfolio use: 72 products, 25 suppliers, 13 warehouses, 12,000 
 **Known limitation:** quantities in `FactInventory` do not match the other fact tables (933,000 units sold in snapshots against 54,006 in `FactSales`). Inventory and transaction metrics should be read separately.
 
 ## SQL Analysis
-[Analysis queries](SQL/02_analysis_queries.sql) use joins, aggregations, CTEs and the `RANK` and `LAG` window functions.
+Analysis queries use joins, aggregations, CTEs and the `RANK` and `LAG` window functions.
 
 ## Power BI Dashboard
 - Slicers: year, supplier, category, product, warehouse, stock status
